@@ -1,0 +1,307 @@
+/* Order Instance Interface Stylesheet */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    min-height: 500px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 24px;
+    color: #5DADE2;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.food-name {
+    font-size: 1.2em;
+    color: #2c3e50;
+}
+
+.food-name strong {
+    color: #1e88e5;
+}
+
+.time-period {
+    background: #e8f5e9;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.time-period p {
+    margin: 0;
+    color: #2c3e50;
+    font-size: 1.05em;
+}
+
+.time-period strong {
+    color: #27ae60;
+}
+
+.no-data {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.no-data p {
+    color: #7f8c8d;
+    font-size: 1.2em;
+    margin: 0;
+}
+
+.stats-section {
+    margin-bottom: 30px;
+    min-height: 250px;
+}
+
+.instance-table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.instance-table thead {
+    background: #5DADE2;
+    color: white;
+}
+
+.instance-table th {
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Cột 2, 3: Mã hóa đơn, Thời gian → left */
+.instance-table th:nth-child(2),
+.instance-table th:nth-child(3) {
+    text-align: left;
+}
+
+/* Cột 6, 7: Đơn giá, Thành tiền → right */
+.instance-table th:nth-child(6),
+.instance-table th:nth-child(7) {
+    text-align: right;
+}
+
+/* Cột 1, 4, 5, 8: STT, Bàn số, SL, Hành động → center (mặc định) */
+
+.instance-table tbody tr {
+    border-bottom: 1px solid #ecf0f1;
+    transition: background-color 0.2s ease;
+}
+
+.instance-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.instance-table tbody tr:hover {
+    background-color: #f0f0f0;
+}
+
+.instance-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.instance-table td {
+    padding: 15px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+/* Cột 2, 3: Mã hóa đơn, Thời gian → left */
+.instance-table td:nth-child(2),
+.instance-table td:nth-child(3) {
+    text-align: left;
+}
+
+/* Cột 6, 7: Đơn giá, Thành tiền → right (class .price và .amount) */
+
+.invoice-id {
+    font-weight: 600;
+    color: #1e88e5;
+    font-family: 'Courier New', monospace;
+}
+
+.order-time {
+    color: #34495e;
+    font-size: 0.95em;
+}
+
+.price,
+.amount {
+    font-weight: 600;
+    color: #27ae60;
+    text-align: right;
+}
+
+.amount {
+    font-size: 1.05em;
+}
+
+.btn-detail {
+    display: inline-block;
+    background: #5DADE2;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.9em;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-detail:hover {
+    transform: translateY(-2px);
+}
+
+.button-section {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.btn-back {
+    background: #6c757d;
+    color: white;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+    background: #7f8c8d;
+    transform: translateY(-2px);
+}
+
+/* Pagination Styles */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-top: 20px;
+    padding: 10px 0;
+}
+
+.page-link {
+    display: inline-block;
+    padding: 8px 12px;
+    background: white;
+    color: #5DADE2;
+    border: 2px solid #5DADE2;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    min-width: 35px;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.page-link:hover {
+    background: #5DADE2;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.page-link.active {
+    background: #5DADE2;
+    color: white;
+    cursor: default;
+    box-shadow: 0 4px 8px rgba(93, 173, 226, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .instance-table {
+        font-size: 0.9em;
+    }
+
+    .instance-table th,
+    .instance-table td {
+        padding: 12px 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    .header h1 {
+        font-size: 2em;
+    }
+
+    .food-name {
+        font-size: 1.1em;
+    }
+
+    .instance-table {
+        font-size: 0.85em;
+    }
+
+    .instance-table th,
+    .instance-table td {
+        padding: 10px 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 1.5em;
+    }
+
+    .food-name {
+        font-size: 1em;
+    }
+
+    .instance-table {
+        font-size: 0.75em;
+    }
+
+    .instance-table th,
+    .instance-table td {
+        padding: 8px 5px;
+    }
+
+    .btn-detail {
+        padding: 6px 12px;
+        font-size: 0.8em;
+    }
+}

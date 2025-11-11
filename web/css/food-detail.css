@@ -1,0 +1,180 @@
+/* food-detail.css - Giao diện chi tiết món ăn */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+    min-height: 450px;
+}
+
+.header {
+    padding-bottom: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #5DADE2;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Detail Content */
+.detail-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+/* Food Image Section */
+.food-image-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.food-image-large {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.no-image-placeholder {
+    width: 250px;
+    height: 250px;
+    background: #f8f9fa;
+    border: 2px dashed #ddd;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #999;
+    font-size: 1.2em;
+    text-align: left;
+}
+
+/* Food Info Section */
+.food-info-section {
+    flex: 1;
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.info-table tr {
+    border-bottom: 1px solid #eee;
+}
+
+.info-table th {
+    text-align: left;
+    padding: 15px 10px;
+    background: #f8f9fa;
+    color: #333;
+    font-weight: 600;
+    width: 35%;
+    vertical-align: top;
+}
+
+.info-table td {
+    padding: 15px 10px;
+    color: #555;
+    vertical-align: top;
+}
+
+.price {
+    color: #e74c3c;
+    font-size: 1.3em;
+    font-weight: 700;
+}
+
+.no-info {
+    color: #999;
+    font-style: italic;
+}
+
+/* Button Section */
+.button-section {
+    text-align: left;
+    margin-top: 80px;
+}
+
+.btn-back {
+    background: #6c757d;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+    background: #5a6268;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 1.5em;
+    }
+
+    .detail-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .food-image-large {
+        max-width: 100%;
+    }
+
+    .no-image-placeholder {
+        width: 100%;
+        height: 200px;
+    }
+
+    .info-table th,
+    .info-table td {
+        padding: 10px 5px;
+        font-size: 0.95em;
+    }
+
+    .info-table th {
+        width: 40%;
+    }
+
+    .price {
+        font-size: 1.1em;
+    }
+}
